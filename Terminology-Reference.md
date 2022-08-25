@@ -1,0 +1,50 @@
+## Terminology Keys
+
+### Adjective Types
+   - `_adj-architecture_` - A list of architectural adjectives and styles
+   - `_adj-beauty_` - A list of beauty adjectives for people (maybe things?)
+   - `_adj-general_` - A list of general adjectives for people/things.
+   - `_adj-horror_` - A list of horror adjectives
+### Art Types
+   - `_artist_` - A comprehensive list of artists by **MisterRuffian** <font size="2">(<font color="7e87f6">Discord</font> Misterruffian#2891)</font>
+   - `_color_` - A comprehensive list of colors
+   - `_portrait-type_` - A list of common portrait types/poses
+   - `_style_` - A list of art styles and mediums
+### Computer Graphics Types
+   - `_3d-terms_` - A list of 3D graphics terminology
+   - `_color-palette_` - A list of computer and video game console color palettes
+   - `_hd_` - A list of high definition resolution terms
+### Miscellaneous Types
+   - `_details_` - A list of detail descriptors
+   - `_site_` - A list of websites to query
+   - `_gen-modififer_` - A list of general modifiers adopted from [Weird Wonderful AI Art](https://weirdwonderfulai.art/)
+   - `_neg-weight_` - A lsit of negative weight ideas
+   - `_punk_` - A list of punk modifier (eg. cyberpunk)
+   - ` _pop-culture_` - A list of popular culture movies, shows, etc
+   - `_pop-location_` - A list of popular tourist locations
+   - `_fantasy-setting_` - A list of fantasy location settings
+   - `_fantasy-creature_` - A list of fantasy creatures
+### Noun Types
+   - `_noun-beauty_` - A list of beauty related nouns
+   - `_noun-emote_` - A list of emotions and expressions
+   - `_noun-fantasy_` - A list of fantasy nouns
+   - `_noun-general_` - A list of general nouns
+   - `_noun-horror_` - A list of horror nouns
+### People Types
+   - `_bodyshape_` - A list of body shapes
+   - `_celeb_` - A list of celebrities
+   - `_eyecolor_` - A list of eye colors
+   - `_hair_` - A list of hair types
+   - `_nationality_` - A list of nationalities
+   - `_occputation_` A list of occupation types
+   - `_skin-color_` - A list of skin tones
+   - `_identity-young_` A list of young identifiers
+   - `_identity-adult_` A list of adult identifiers
+   - `_identity_` A list of general identifiers
+### Photography / Image / Film Types
+   - `_aspect-ratio_` - A list of common aspect ratios
+   - `_cameras_` - A list of camera models *(including manufactuerer)*
+   - `_camera-manu_` - A list of camera manufacturers
+   - `_f-stop_` - A list of camera aperture f-stop
+   - `_focal-length_` - A list of focal length ranges
+   - `_photo-term_` - A list of photography terms relating to photos
