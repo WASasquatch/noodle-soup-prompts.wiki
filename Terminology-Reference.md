@@ -7,19 +7,19 @@
    - `_adj-horror_` - A list of horror adjectives
 ### Art Types
    - `_artist_` - A comprehensive list of artists by **MisterRuffian** <font size="2">(<font color="7e87f6">Discord</font> Misterruffian#2891)</font>
-   - `_color_` - A comprehensive list of colors
+   - `_color_` - A comprehensive list of colours
    - `_portrait-type_` - A list of common portrait types/poses
    - `_style_` - A list of art styles and mediums
 ### Computer Graphics Types
    - `_3d-terms_` - A list of 3D graphics terminology
-   - `_color-palette_` - A list of computer and video game console color palettes
+   - `_color-palette_` - A list of computer and video game console colour palettes
    - `_hd_` - A list of high definition resolution terms
 ### Miscellaneous Types
    - `_animals_` - A comprehensive list of modern animals
    - `_details_` - A list of detail descriptors
    - `_site_` - A list of websites to query
    - `_gen-modififer_` - A list of general modifiers adopted from [Weird Wonderful AI Art](https://weirdwonderfulai.art/)
-   - `_neg-weight_` - A lsit of negative weight ideas
+   - `_neg-weight_` - A list of negative weight ideas
    - `_punk_` - A list of punk modifier (eg. cyberpunk)
    - ` _pop-culture_` - A list of popular culture movies, shows, etc
    - `_pop-location_` - A list of popular tourist locations
@@ -34,7 +34,7 @@
 ### People Types
    - `_bodyshape_` - A list of body shapes
    - `_celeb_` - A list of celebrities
-   - `_eyecolor_` - A list of eye colors
+   - `_eyecolor_` - A list of eye colours
    - `_hair_` - A list of hair types
    - `_nationality_` - A list of nationalities
    - `_occputation_` A list of occupation types
@@ -44,7 +44,7 @@
    - `_identity_` A list of general identifiers
 ### Photography / Image / Film Types
    - `_aspect-ratio_` - A list of common aspect ratios
-   - `_cameras_` - A list of camera models *(including manufactuerer)*
+   - `_cameras_` - A list of camera models *(including manufacturer)*
    - `_camera-manu_` - A list of camera manufacturers
    - `_f-stop_` - A list of camera aperture f-stop
    - `_focal-length_` - A list of focal length ranges
