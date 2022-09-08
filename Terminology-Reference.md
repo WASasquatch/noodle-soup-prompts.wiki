@@ -15,6 +15,7 @@
    - `_color-palette_` - A list of computer and video game console color palettes
    - `_hd_` - A list of high definition resolution terms
 ### Miscellaneous Types
+   - `_animals_` - A comprehensive list of modern animals
    - `_details_` - A list of detail descriptors
    - `_site_` - A list of websites to query
    - `_gen-modififer_` - A list of general modifiers adopted from [Weird Wonderful AI Art](https://weirdwonderfulai.art/)
