@@ -8,6 +8,7 @@
 ### Art Types
    - `_artist_` - A comprehensive list of artists by **MisterRuffian** <font size="2">(<font color="7e87f6">Discord</font> Misterruffian#2891)</font>
    - `_color_` - A comprehensive list of colours
+   - `_movement_` - A comprehensive list of art movements *(styles and themes in popular culture)*
    - `_portrait-type_` - A list of common portrait types/poses
    - `_style_` - A list of art styles and mediums
 ### Computer Graphics Types
@@ -32,7 +33,13 @@
    - `_noun-general_` - A list of general nouns
    - `_noun-horror_` - A list of horror nouns
 ### People Types
-   - `_bodyshape_` - A list of body shapes
+   - `_body-heavy_` - A list of heavy body types
+   - `_body-light_` - A list of light body types
+   - `_body-fit_` - A list of fit body types
+   - `_body-poor_` - A list of sickly-like and poor health body types
+   - `_body-shape_` - A list of asymmetric body types
+   - `_body_short_` - A list of short body types
+   - `_body_tall_` - A list of tall body types
    - `_celeb_` - A list of celebrities
    - `_eyecolor_` - A list of eye colours
    - `_gender_` - A basic list of gender types
