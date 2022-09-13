@@ -35,6 +35,7 @@
    - `_bodyshape_` - A list of body shapes
    - `_celeb_` - A list of celebrities
    - `_eyecolor_` - A list of eye colours
+   - `_gender_` - A basic list of gender types
    - `_hair_` - A list of hair types
    - `_nationality_` - A list of nationalities
    - `_occputation_` A list of occupation types
