@@ -14,18 +14,26 @@
 ### Computer Graphics Types
    - `_3d-terms_` - A list of 3D graphics terminology
    - `_color-palette_` - A list of computer and video game console colour palettes
+   - `_games_` - A list of popular games
    - `_hd_` - A list of high definition resolution terms
+### Cosmic Types
+   - `_cosmic-galaxy_` - A list of popular galaxies
+   - `_cosmic-nebula_` - A list of popular nebulas
+   - `_cosmic-star_` - A list of popular stars
 ### Miscellaneous Types
    - `_animals_` - A comprehensive list of modern animals
    - `_details_` - A list of detail descriptors
    - `_site_` - A list of websites to query
+   - `_fantasy-setting_` - A list of fantasy location settings
+   - `_fantasy-creature_` - A list of fantasy creatures
    - `_gen-modififer_` - A list of general modifiers adopted from [Weird Wonderful AI Art](https://weirdwonderfulai.art/)
    - `_neg-weight_` - A list of negative weight ideas
    - `_punk_` - A list of punk modifier (eg. cyberpunk)
-   - ` _pop-culture_` - A list of popular culture movies, shows, etc
+   - `_pop-culture_` - A list of popular culture movies, shows, etc
    - `_pop-location_` - A list of popular tourist locations
-   - `_fantasy-setting_` - A list of fantasy location settings
-   - `_fantasy-creature_` - A list of fantasy creatures
+   - `_scenario-desc_` - A list of scenario descriptions
+     - Ex: `A place flooded by the sea and with beach sand`
+   - `_trippy_` - Trippy psychedelic words
 ### Noun Types
    - `_noun-beauty_` - A list of beauty related nouns
    - `_noun-emote_` - A list of emotions and expressions
