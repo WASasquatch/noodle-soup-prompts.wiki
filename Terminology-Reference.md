@@ -46,7 +46,7 @@
    - `_body-fit_` - A list of fit body types
    - `_body-poor_` - A list of sickly-like and poor health body types
    - `_body-shape_` - A list of asymmetric body types
-   - `_body_short_` - A list of short body types
+   - `_body-short_` - A list of short body types
    - `_body_tall_` - A list of tall body types
    - `_celeb_` - A list of celebrities
    - `_eyecolor_` - A list of eye colours
