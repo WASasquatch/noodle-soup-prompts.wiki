@@ -59,7 +59,7 @@
  -  `_flower_` - A list of flower species
  -  `_fruit_` - A list of fruit species
  -  `_tree_` - A list of tree species
- -  `_dinosaur_` - A list of flower species
+ -  `_dinosaur_` - A list of dinosaur species
 
 ### Noun Types
 
