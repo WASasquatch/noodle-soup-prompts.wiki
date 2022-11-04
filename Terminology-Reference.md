@@ -57,6 +57,7 @@
  -  `_bird_` - A list of bird species
  -  `_fish_` - A list of fish species
  -  `_flower_` - A list of flower species
+ -  `_forest-type_` - A list of forest types
  -  `_fruit_` - A list of fruit species
  -  `_tree_` - A list of tree species
  -  `_dinosaur_` - A list of dinosaur species
